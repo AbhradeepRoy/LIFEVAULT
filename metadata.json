@@ -1,0 +1,6 @@
+{
+  "name": "LIFEVAULT",
+  "description": "A secure digital locker for certificates, clinical medical reports, financial records, and an AI-powered prescription reminder assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
